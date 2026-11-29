@@ -3,6 +3,7 @@ import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
 import { extractText, getDocumentProxy } from 'unpdf';
+import os from 'os';
 
 export interface StoredChunk {
   id: string;
@@ -45,7 +46,7 @@ export interface RetrievedCitation {
   score: number;
 }
 
-const STORE_PATH = path.join('/tmp', 'foliorag-documents.json');
+const STORE_PATH = path.join(os.tmpdir(), 'foliorag-documents.json');
 const documentsMap = new Map<string, StoredDocument>();
 
 function resolveGeminiApiKey(): string {
@@ -69,6 +70,7 @@ function getAiClient(): GoogleGenAI {
     httpOptions: {
       headers: {
         'User-Agent': 'aistudio-build',
+        'x-goog-api-key': apiKey,
       },
     },
   });
