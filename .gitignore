@@ -1,8 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.db
+*.sqlite3
+
+# Node / Frontend
 node_modules/
-build/
 dist/
-coverage/
+
+# Environment & Editor
+.env
+.env.local
+.vscode/
 .DS_Store
-*.log
-.env*
-!.env.example

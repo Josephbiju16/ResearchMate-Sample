@@ -390,7 +390,7 @@ export default function App() {
             onClick={() => setMode('qa')}
             className="shrink-0 whitespace-nowrap font-display text-lg font-bold tracking-tight text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
           >
-            FolioRAG
+            ResearchMate
           </button>
 
           <nav
